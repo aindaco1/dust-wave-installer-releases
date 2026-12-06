@@ -48,7 +48,7 @@ For Store and Pool reports, choose a project email address you are comfortable s
 
 Version 0.5.0 adds signed updates from the public GitHub releases. If you have version 0.4.0 or earlier, download and install the newer desktop app once. Your installation records are kept in the app’s data directory. [Download Dust Wave Installer](https://github.com/aindaco1/dust-wave-installer-releases/releases/latest)
 
-The installer checks for new versions at startup, at most once every 24 hours. You can check at any time from **Help → Check for Installer Updates**. Review the available version and finish any active site setup before choosing to install and restart. The installer verifies the update signature before installing it. On Debian or Ubuntu, the system may ask for your administrator password.
+The installer checks for new versions at startup, at most once every 24 hours. To check manually, select the circled down-arrow in the top-right corner of the installer window. Hover over it to see **Check for Installer Updates…**. In versions 0.5.0 and 0.5.1, use the Help menu to get the newer installer. Review the available version and finish any active site setup before choosing to install and restart. The installer verifies the update signature before installing it. On Debian or Ubuntu, the system may ask for your administrator password.
 
 ## Updates and resuming setup
 
