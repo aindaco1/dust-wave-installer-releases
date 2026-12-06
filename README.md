@@ -54,7 +54,7 @@ The installer checks for new versions at startup, at most once every 24 hours. Y
 
 Reopen Dust Wave Installer and choose **Continue setup** if you closed the app during deployment. This verifies the installation and removes its temporary GitHub Actions credentials. Bookmark the admin address to manage the site.
 
-Choose **Check for site updates** to compare your installed code with the reviewed release. An eligible update opens a pull request that preserves your content, including edits, drafts and removed samples. If you customized application code, the installer lists the files to review. You choose when to merge and deploy.
+Each installer release lists its four app versions in **Included app versions**. Fresh installs and **Check for site updates** use the same bundled versions. Updating the installer keeps your deployed sites on their existing versions until you approve a site update. An eligible update opens a pull request that preserves your content, including edits, drafts and removed samples. If you customized application code, the installer lists the files to review. You choose when to merge and deploy.
 
 ## Downloads
 
